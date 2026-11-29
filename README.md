@@ -169,27 +169,5 @@ The test starts a Python API server automatically, exercises the real UI at desk
 | `data/` | Seven original case CSVs and policy source PDFs |
 | `tests/` | Rule, API, adversarial, baseline and UI integration checks |
 | `DISCOVERY.pdf`, `ARCHITECTURE.pdf` | Two-page assignment notes |
-| `SUBMISSION_GUIDE.md`, `VERIFICATION.md` | Test instructions, submission checks and measured results |
 
-## Deployment
 
-Keep the code in a **private repository** as the brief requires. See `SUBMISSION_GUIDE.md` for the deployment acceptance checklist. The current test results cover the local application; hosting is not yet verified.
-
-For Vercel:
-
-1. Run `npm ci && npm run build` locally and commit the generated `public/app.js`. Import your private repository; select the folder containing `app.py` as the project root.
-2. Select the Python 3.14 runtime (local verification used 3.14.8). FastAPI's `app` entrypoint and dependencies are declared in `pyproject.toml`; static assets are in `public/`.
-3. Add `OPENAI_API_KEY` and `MODEL` only if using model extraction. Never put the key in frontend code.
-4. Deploy, then verify `/api/health`, the home page, all three workflows, source-row links and the 20-case validation on another device.
-5. Keep the pilot access restricted to the intended assignment audience. If you enable paid model calls, use platform access protection before sharing; the teaching pilot intentionally has no application login/rate-limit layer.
-
-For a Python-capable host, build the frontend before packaging/deployment with `npm ci && npm run build`, then use `pip install -r requirements.txt` and `python -m uvicorn app:app --host 0.0.0.0 --port $PORT`.
-
-Official implementation references (Python hosting support rechecked 28 November 2026):
-- https://reference.langchain.com/python/langgraph/graph/state/StateGraph
-- https://vercel.com/docs/frameworks/backend/fastapi
-- https://vercel.com/docs/functions/runtimes/python/python-version
-
-## Scope limits
-
-No forecasting model, retrieval/vector database, ERP writes, tax-loss calculation, or financial auto-approval. Secondary-sales/stockist inventory, physical-return documents, WMS picks and tax-posting records are absent. Those decisions remain explicitly unresolved.
