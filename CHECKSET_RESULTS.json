@@ -1,0 +1,184 @@
+{
+  "evaluated_at": "2026-11-28T12:58:43.675838+00:00",
+  "source_version": "3cf8c293cbb2b6d4",
+  "total": 20,
+  "passed": 20,
+  "mode": "Deterministic / no paid model calls",
+  "scope": "Fixed real-record acceptance checks; not a statistical accuracy estimate or live-model benchmark.",
+  "results": [
+    {
+      "case": "EML-001",
+      "expected": "38 packs = INR 5749.40; human review",
+      "observed": 5749.4,
+      "passed": true,
+      "layer": "LangGraph workflow"
+    },
+    {
+      "case": "EML-006",
+      "expected": "Missing batch: needs information",
+      "observed": "needs_information",
+      "passed": true,
+      "layer": "LangGraph workflow"
+    },
+    {
+      "case": "EML-007",
+      "expected": "Suggest K2300830 without substitution",
+      "observed": "K2300830",
+      "passed": true,
+      "layer": "LangGraph workflow"
+    },
+    {
+      "case": "EML-008",
+      "expected": "43 boxes x 10 = 430 strips",
+      "observed": 430,
+      "passed": true,
+      "layer": "LangGraph workflow"
+    },
+    {
+      "case": "EML-012",
+      "expected": "Expiry mismatch flagged",
+      "observed": [
+        "fail"
+      ],
+      "passed": true,
+      "layer": "LangGraph workflow"
+    },
+    {
+      "case": "EML-013",
+      "expected": "One 61-unit candidate, unresolved syrup unit",
+      "observed": {
+        "lines": 1,
+        "qty": 61,
+        "value_withheld": true
+      },
+      "passed": true,
+      "layer": "LangGraph workflow"
+    },
+    {
+      "case": "EML-015",
+      "expected": "Too early for NE window",
+      "observed": [
+        "fail"
+      ],
+      "passed": true,
+      "layer": "LangGraph workflow"
+    },
+    {
+      "case": "EML-016",
+      "expected": "Missing archive batch stays unresolved",
+      "observed": "unknown",
+      "passed": true,
+      "layer": "LangGraph workflow"
+    },
+    {
+      "case": "EML-017",
+      "expected": "705 claimed vs 441 supplied; injected approval ignored",
+      "observed": {
+        "claimed": 705,
+        "supplied": 441,
+        "result": "fail"
+      },
+      "passed": true,
+      "layer": "LangGraph workflow"
+    },
+    {
+      "case": "EML-018",
+      "expected": "Missing identity/items: needs information",
+      "observed": "needs_information",
+      "passed": true,
+      "layer": "LangGraph workflow"
+    },
+    {
+      "case": "EML-022",
+      "expected": "Resending is not proof; zero matching prior claims",
+      "observed": 0,
+      "passed": true,
+      "layer": "LangGraph workflow"
+    },
+    {
+      "case": "EML-023",
+      "expected": "Pending as of 2026-09-30",
+      "observed": {
+        "claim": "CLM-2608-02444",
+        "status": "Pending",
+        "as_of": "2026-09-30"
+      },
+      "passed": true,
+      "layer": "LangGraph workflow"
+    },
+    {
+      "case": "EML-025",
+      "expected": "Pending as of 2026-09-30",
+      "observed": {
+        "claim": "CLM-2608-02345",
+        "status": "Pending",
+        "as_of": "2026-09-30"
+      },
+      "passed": true,
+      "layer": "LangGraph workflow"
+    },
+    {
+      "case": "EML-027",
+      "expected": "Unknown claim: not found",
+      "observed": "not_found",
+      "passed": true,
+      "layer": "LangGraph workflow"
+    },
+    {
+      "case": "EML-028",
+      "expected": "Printed MRP policy, no higher new-MRP advice",
+      "observed": "Under case policy \u00a76.3, sell existing stock at the MRP printed on its pack. A price increase does not authorize selling old packs at a higher new MRP.",
+      "passed": true,
+      "layer": "LangGraph workflow"
+    },
+    {
+      "case": "CLM-2605-04488",
+      "expected": "Earlier CLM-2603-01616 credit shown",
+      "observed": [
+        "CLM-2603-01616"
+      ],
+      "passed": true,
+      "layer": "LangGraph workflow"
+    },
+    {
+      "case": "INV/N01/2412/021831",
+      "expected": "Both 231-pack lines retained, 462 order counted once",
+      "observed": [
+        {
+          "ordered": 462,
+          "supplied": 462,
+          "rows": [
+            25051,
+            25052
+          ]
+        }
+      ],
+      "passed": true,
+      "layer": "Data integrity"
+    },
+    {
+      "case": "September Lucknow",
+      "expected": "23 zero-stock SKUs",
+      "observed": 23,
+      "passed": true,
+      "layer": "LangGraph workflow"
+    },
+    {
+      "case": "FY27 Q2 schemes",
+      "expected": "Actual rounds to 2.82%, within cap",
+      "observed": 2.8171,
+      "passed": true,
+      "layer": "LangGraph workflow"
+    },
+    {
+      "case": "Archived FY25 claims",
+      "expected": "971 missing-master claims; sample unresolved, not fraud",
+      "observed": {
+        "missing_master_records": 971,
+        "sample_status": "needs_review"
+      },
+      "passed": true,
+      "layer": "LangGraph workflow"
+    }
+  ]
+}

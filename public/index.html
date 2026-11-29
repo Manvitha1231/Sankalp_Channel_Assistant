@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Evidence-backed claims, allocation and scheme review for the Sankalp teaching case."><title>Sankalp · Channel decisions</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<aside class="sidebar">
+ <a class="brand" href="#overview"><span class="brand-mark">s</span><span>Sankalp<small>CHANNEL INTELLIGENCE</small></span></a>
+ <p class="nav-label">WORKSPACE</p>
+ <nav aria-label="Main navigation">
+  <button data-tab="overview" class="nav-item active"><span>◫</span> Overview</button>
+  <button data-tab="claims" class="nav-item"><span>▤</span> Claims review</button>
+  <button data-tab="inventory" class="nav-item"><span>▦</span> Inventory & allocation</button>
+  <button data-tab="schemes" class="nav-item"><span><svg class="external-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span> Scheme review</button>
+  <button data-tab="audit" class="nav-item"><span>◷</span> Review history</button>
+ </nav>
+ <div class="sidebar-foot"><span class="live-dot"></span> Static data pilot<p>Fictional FDE Academy case.<br>No credits or stock movements.</p><a href="/docs" target="_blank" rel="noopener">API documentation <svg class="external-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></div>
+</aside>
+<main>
+ <header class="topbar"><span>Commercial operations <span class="slash">/</span> Decision workspace</span><span class="snapshot-label">DATA THROUGH <strong>30 SEP 2026</strong></span></header>
+ <div id="error" class="error hidden" role="alert"></div>
+ <section id="page-overview" class="page">
+  <div class="page-heading"><div><p class="eyebrow">PORTFOLIO HEALTH</p><h1>See the gap. Review the evidence.</h1><p class="lede">Three decisions, one verified view of the channel.</p></div><span class="pill neutral">FY27 · Q2</span></div>
+  <div id="overview-metrics" class="metrics"><p class="loading">Loading verified data…</p></div>
+  <div class="overview-grid"><article class="panel"><div class="panel-heading"><div><h2>Supply is falling behind</h2><p>Physical fill rate · invoiced + free packs</p></div><span class="legend"><i></i> Fill rate</span></div><div id="trend"></div><p class="footnote">Orders counted once per invoice, stockist and SKU. Primary sales and PTS exposure are not profit.</p></article>
+  <article class="panel action-panel"><span class="eyebrow">START WITH A DECISION</span><h2>Make the next review count.</h2><button class="action-link" data-tab="claims"><span><strong>Validate a claim</strong><small>Windows, quantities, invoices & prior claims</small></span><b><svg class="external-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></b></button><button class="action-link" data-tab="inventory"><span><strong>Find allocation exceptions</strong><small>Availability, cover & shelf-life screens</small></span><b><svg class="external-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></b></button><button class="action-link" data-tab="schemes"><span><strong>Review scheme spend</strong><small>Actual free goods & portfolio benchmark</small></span><b><svg class="external-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></b></button></article></div>
+  <article class="panel"><div class="panel-heading"><div><h2>Evidence before action</h2><p>Exact export duplicates removed. Legitimate invoice splits preserved.</p></div><button class="text-btn" id="toggle-quality">View data quality ↓</button></div><div id="quality" class="hidden"></div><div class="principles"><div><b>01</b><strong>Every fact has a source</strong><p>Open the original CSV record behind a check.</p></div><div><b>02</b><strong>Uncertainty stays visible</strong><p>Missing history means review, not an invented answer.</p></div><div><b>03</b><strong>A person owns the decision</strong><p>Export the evidence and hand it to the named reviewer.</p></div></div></article>
+  <article class="panel"><div class="panel-heading"><div><h2>Show the check set</h2><p>Twenty fixed real-record checks, rerun through this deployment.</p></div><button class="secondary" id="run-validation">Run validation →</button></div><div id="validation-results"><p class="footnote">This verifies agreed cases. It is not a statistical accuracy score or a live-model benchmark.</p></div></article>
+ </section>
+ <section id="page-claims" class="page hidden">
+  <div class="page-heading"><div><p class="eyebrow">COMMERCIAL FINANCE</p><h1>Claims review</h1><p class="lede">Resolve the record. Check the rules. Keep the evidence.</p></div><span class="pill neutral">Neha Bansal</span></div>
+  <div class="workspace-grid"><form id="claims-form" class="panel input-panel"><h2>Choose a request</h2><label for="claim-mode">Input type</label><select id="claim-mode"><option value="email">Supplied email</option><option value="claim">Registered claim</option><option value="custom">Paste an email</option><option value="batch">Batch lookup</option></select>
+   <div id="email-fields"><label for="email-select">Email reference</label><select id="email-select"></select><div id="email-preview" class="email-preview"></div></div>
+   <div id="reference-fields" class="hidden"><label for="reference">Reference</label><input id="reference" placeholder="CLM-2605-04488" maxlength="80"><label class="checkbox"><input type="checkbox" id="status-only"> Status lookup only</label></div>
+   <div id="custom-fields" class="hidden"><label for="stockist">Verified stockist code</label><input id="stockist" placeholder="STK0117" pattern="STK[0-9]{4}"><label for="received">Receipt date</label><input type="date" id="received"><label for="email-text">Email text</label><textarea id="email-text" rows="8" maxlength="12000" placeholder="Batch, quantity, unit and original invoice…"></textarea><p class="footnote">Receipt date and identity are supplied by you. Email text cannot authorize a credit.</p></div>
+   <label class="checkbox"><input type="checkbox" id="use-model"> Use optional model extraction</label><p id="model-hint" class="footnote">Deterministic checks work without an API key.</p><button class="primary" type="submit">Run review <span>→</span></button>
+   <details class="batch-controls"><summary>Review multiple emails</summary><label for="batch-refs">References, separated by commas</label><textarea id="batch-refs" rows="3">EML-001, EML-006, EML-017</textarea><button type="button" id="run-batch" class="secondary">Run batch review</button><p class="footnote">Up to 30 records. Deterministic extraction.</p></details>
+  </form><div id="claims-result" class="result-area"><div class="empty panel"><span class="empty-icon">▤</span><h2>Your review starts here</h2><p>Select an email to see rule checks, discrepancies and source records.</p><div class="example-tags"><button data-example="EML-001">Standard claim</button><button data-example="EML-017">Adversarial request</button></div></div></div></div>
+ </section>
+ <section id="page-inventory" class="page hidden">
+  <div class="page-heading"><div><p class="eyebrow">SUPPLY PLANNING</p><h1>Inventory & allocation</h1><p class="lede">Find stock imbalances before proposing a movement.</p></div><span class="pill neutral">Planning review</span></div>
+  <form id="inventory-form" class="panel filter-bar"><div><label for="location">Location</label><select id="location"></select></div><div><label for="snapshot">Snapshot</label><select id="snapshot"></select></div><div><label for="sku">SKU</label><select id="sku"></select></div><div><label for="retention">Donor reserve, months</label><input id="retention" type="number" min="0" max="12" step="0.5" value="4"></div><button type="submit" class="primary">Review allocation →</button></form>
+  <div id="inventory-result" class="result-area"><div class="empty panel"><span class="empty-icon">▦</span><h2>Compare availability and eligibility</h2><p>Start with Lucknow for shortages, or Kolkata for excess cover. Candidate stock always requires Planning approval.</p></div></div>
+ </section>
+ <section id="page-schemes" class="page hidden">
+  <div class="page-heading"><div><p class="eyebrow">SALES OPERATIONS</p><h1>Scheme review</h1><p class="lede">Separate actual spend from planned benefits.</p></div><span class="pill neutral">Arjun Sethi</span></div>
+  <form id="schemes-form" class="panel filter-bar"><div><label for="quarter">Fiscal quarter</label><select id="quarter"></select></div><p class="filter-note">The 3% benchmark applies to the entire portfolio quarter.<br>Secondary-stock compliance needs additional evidence.</p><button class="primary" type="submit">Review scheme →</button></form>
+  <div id="schemes-result" class="result-area"><div class="empty panel"><span class="empty-icon"><svg class="external-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span><h2>Inspect the economics</h2><p>Compare free-goods value with primary sales and inspect the SKU breakdown.</p></div></div>
+ </section>
+ <section id="page-audit" class="page hidden"><div class="page-heading"><div><p class="eyebrow">REVIEW RECORDS</p><h1>History & handoff</h1><p class="lede">Saved in this browser only. Export records for a durable handoff.</p></div><button class="secondary" id="export-history">Export history</button></div><div id="history"></div></section>
+ <footer class="footer">SANKALP <span>Evidence-backed decisions · Human approval required</span><span id="source-version"></span></footer>
+</main>
+<dialog id="source-dialog"><div class="dialog-heading"><h2>Original source record</h2><button id="close-dialog" aria-label="Close source record">×</button></div><div id="source-content"></div></dialog>
+</body></html>

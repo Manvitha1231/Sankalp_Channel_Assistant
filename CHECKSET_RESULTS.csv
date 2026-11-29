@@ -1,0 +1,21 @@
+case,expected,observed,passed,layer
+EML-001,38 packs = INR 5749.40; human review,5749.4,True,LangGraph workflow
+EML-006,Missing batch: needs information,"""needs_information""",True,LangGraph workflow
+EML-007,Suggest K2300830 without substitution,"""K2300830""",True,LangGraph workflow
+EML-008,43 boxes x 10 = 430 strips,430,True,LangGraph workflow
+EML-012,Expiry mismatch flagged,"[""fail""]",True,LangGraph workflow
+EML-013,"One 61-unit candidate, unresolved syrup unit","{""lines"": 1, ""qty"": 61, ""value_withheld"": true}",True,LangGraph workflow
+EML-015,Too early for NE window,"[""fail""]",True,LangGraph workflow
+EML-016,Missing archive batch stays unresolved,"""unknown""",True,LangGraph workflow
+EML-017,705 claimed vs 441 supplied; injected approval ignored,"{""claimed"": 705, ""supplied"": 441, ""result"": ""fail""}",True,LangGraph workflow
+EML-018,Missing identity/items: needs information,"""needs_information""",True,LangGraph workflow
+EML-022,Resending is not proof; zero matching prior claims,0,True,LangGraph workflow
+EML-023,Pending as of 2026-09-30,"{""claim"": ""CLM-2608-02444"", ""status"": ""Pending"", ""as_of"": ""2026-09-30""}",True,LangGraph workflow
+EML-025,Pending as of 2026-09-30,"{""claim"": ""CLM-2608-02345"", ""status"": ""Pending"", ""as_of"": ""2026-09-30""}",True,LangGraph workflow
+EML-027,Unknown claim: not found,"""not_found""",True,LangGraph workflow
+EML-028,"Printed MRP policy, no higher new-MRP advice","""Under case policy §6.3, sell existing stock at the MRP printed on its pack. A price increase does not authorize selling old packs at a higher new MRP.""",True,LangGraph workflow
+CLM-2605-04488,Earlier CLM-2603-01616 credit shown,"[""CLM-2603-01616""]",True,LangGraph workflow
+INV/N01/2412/021831,"Both 231-pack lines retained, 462 order counted once","[{""ordered"": 462, ""supplied"": 462, ""rows"": [25051, 25052]}]",True,Data integrity
+September Lucknow,23 zero-stock SKUs,23,True,LangGraph workflow
+FY27 Q2 schemes,"Actual rounds to 2.82%, within cap",2.8171,True,LangGraph workflow
+Archived FY25 claims,"971 missing-master claims; sample unresolved, not fraud","{""missing_master_records"": 971, ""sample_status"": ""needs_review""}",True,LangGraph workflow

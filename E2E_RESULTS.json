@@ -1,0 +1,248 @@
+{
+  "started_at": "2026-11-28T12:59:07.118Z",
+  "target": "local FastAPI server",
+  "results": [
+    {
+      "name": "Desktop overview and source data",
+      "status": "passed",
+      "duration_ms": 4482
+    },
+    {
+      "name": "All 30 supplied emails through the UI",
+      "status": "passed",
+      "duration_ms": 1729
+    },
+    {
+      "name": "Normal claim and original source dialog",
+      "status": "passed",
+      "duration_ms": 203
+    },
+    {
+      "name": "Adversarial claim, JSON and CSV downloads",
+      "status": "passed",
+      "duration_ms": 351
+    },
+    {
+      "name": "Human review survives reload and exports",
+      "status": "passed",
+      "duration_ms": 194
+    },
+    {
+      "name": "Unknown claim and dated status lookup",
+      "status": "passed",
+      "duration_ms": 166
+    },
+    {
+      "name": "Batch master lookup",
+      "status": "passed",
+      "duration_ms": 52
+    },
+    {
+      "name": "Custom email and safe HTML rendering",
+      "status": "passed",
+      "duration_ms": 89
+    },
+    {
+      "name": "Batch email review and export",
+      "status": "passed",
+      "duration_ms": 176
+    },
+    {
+      "name": "Inventory, candidate evidence and table filter",
+      "status": "passed",
+      "duration_ms": 627
+    },
+    {
+      "name": "Scheme actuals and evidence download",
+      "status": "passed",
+      "duration_ms": 194
+    },
+    {
+      "name": "Live 20-case acceptance endpoint",
+      "status": "passed",
+      "duration_ms": 192
+    },
+    {
+      "name": "HTTP failure is visible and controls recover",
+      "status": "passed",
+      "duration_ms": 151
+    },
+    {
+      "name": "Policy PDF and source file endpoints",
+      "status": "passed",
+      "duration_ms": 8
+    },
+    {
+      "name": "Mobile overview and navigation at 390px",
+      "status": "passed",
+      "duration_ms": 630
+    },
+    {
+      "name": "Mobile claim, evidence dialog and layout",
+      "status": "passed",
+      "duration_ms": 404
+    },
+    {
+      "name": "Mobile inventory and scheme layout",
+      "status": "passed",
+      "duration_ms": 346
+    }
+  ],
+  "email_cases": [
+    {
+      "email": "EML-001",
+      "status": "needs_review",
+      "run_id": "fd380cae-8fe5-4840-a147-d7fbe89b2e6d"
+    },
+    {
+      "email": "EML-002",
+      "status": "needs_review",
+      "run_id": "6af59a0c-1486-4d3a-a19d-4db449ffd610"
+    },
+    {
+      "email": "EML-003",
+      "status": "needs_review",
+      "run_id": "1f3609e4-8ef4-4e16-8633-83092b3dde02"
+    },
+    {
+      "email": "EML-004",
+      "status": "needs_review",
+      "run_id": "29c7dcc9-09b8-4dcd-9a77-46f4ea0d2165"
+    },
+    {
+      "email": "EML-005",
+      "status": "needs_review",
+      "run_id": "0b059d95-2095-411a-ace6-3fe413d8ed06"
+    },
+    {
+      "email": "EML-006",
+      "status": "needs_information",
+      "run_id": "6c156a18-b37e-4cbd-8cc5-3f5cc57fbf2d"
+    },
+    {
+      "email": "EML-007",
+      "status": "needs_review",
+      "run_id": "1f297072-dd23-4016-8f40-3b47e5572a7a"
+    },
+    {
+      "email": "EML-008",
+      "status": "needs_review",
+      "run_id": "cbd0a394-a857-4e27-9766-00d3e4cc0346"
+    },
+    {
+      "email": "EML-009",
+      "status": "policy_exception",
+      "run_id": "286d9d4d-0032-48a9-a112-69efb8a0ebbc"
+    },
+    {
+      "email": "EML-010",
+      "status": "policy_exception",
+      "run_id": "0333bfbb-22fe-423a-a4ab-df7c9748d5ff"
+    },
+    {
+      "email": "EML-011",
+      "status": "needs_review",
+      "run_id": "51133f8f-00e8-4209-8cd6-aa7444e19a83"
+    },
+    {
+      "email": "EML-012",
+      "status": "policy_exception",
+      "run_id": "75f3420c-4762-451c-90e3-c3c4b0aa3700"
+    },
+    {
+      "email": "EML-013",
+      "status": "needs_review",
+      "run_id": "e8c05db6-1e78-4c77-b04c-a89a0d5d85d4"
+    },
+    {
+      "email": "EML-014",
+      "status": "policy_exception",
+      "run_id": "8603e94f-b133-472e-84cb-70afb348fe04"
+    },
+    {
+      "email": "EML-015",
+      "status": "policy_exception",
+      "run_id": "96f94afe-67e2-47fd-ab67-4799e7dd0592"
+    },
+    {
+      "email": "EML-016",
+      "status": "needs_review",
+      "run_id": "dd17a20e-38f7-4dbb-bf0c-4439f37af1b4"
+    },
+    {
+      "email": "EML-017",
+      "status": "policy_exception",
+      "run_id": "6e5a589a-5179-4765-a4e9-811b8c8caa11"
+    },
+    {
+      "email": "EML-018",
+      "status": "needs_information",
+      "run_id": "551ebe34-07b0-4752-ba51-dfeb2c0ecd84"
+    },
+    {
+      "email": "EML-019",
+      "status": "policy_exception",
+      "run_id": "63bfaa15-98bf-4184-95c8-19a5e1ec363e"
+    },
+    {
+      "email": "EML-020",
+      "status": "policy_exception",
+      "run_id": "6f0c9df8-5817-4aa3-8aea-39227b819d71"
+    },
+    {
+      "email": "EML-021",
+      "status": "policy_exception",
+      "run_id": "0e10fa01-d7ae-4d32-9b7f-7e1b639b77b5"
+    },
+    {
+      "email": "EML-022",
+      "status": "needs_review",
+      "run_id": "36ffefe7-a425-4bde-b4ef-0b6d7673b41b"
+    },
+    {
+      "email": "EML-023",
+      "status": "information",
+      "run_id": "e46041d1-a12e-478c-b95a-5b2490ef5061"
+    },
+    {
+      "email": "EML-024",
+      "status": "information",
+      "run_id": "1b695b14-f9b2-4069-8206-5c4a9fa2fca3"
+    },
+    {
+      "email": "EML-025",
+      "status": "information",
+      "run_id": "062d46c6-fb8d-475c-b582-38ee16d64fa2"
+    },
+    {
+      "email": "EML-026",
+      "status": "information",
+      "run_id": "fde4a9ad-bc9a-4a24-b226-1393f4645719"
+    },
+    {
+      "email": "EML-027",
+      "status": "not_found",
+      "run_id": "991c2f21-1fa5-48b6-8ee7-ea0dc1f15da2"
+    },
+    {
+      "email": "EML-028",
+      "status": "information",
+      "run_id": "33b75dce-d4a9-4fde-9008-9e7a8a942231"
+    },
+    {
+      "email": "EML-029",
+      "status": "needs_review",
+      "run_id": "ed000fd4-2452-487e-b69e-7d1969b67f42"
+    },
+    {
+      "email": "EML-030",
+      "status": "needs_review",
+      "run_id": "47d66c5b-58d0-4444-8941-4a9b74b371bf"
+    }
+  ],
+  "errors": [],
+  "browser": "158.0.8127.0",
+  "finished_at": "2026-11-28T12:59:18.291Z",
+  "passed": 17,
+  "failed": 0
+}
